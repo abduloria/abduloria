@@ -1,15 +1,15 @@
 Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Abdulrahman Ahmed O
 ===========================================================================================================================================
 
-Ethical Finance - Focused Data analyst/scientist
+Cybersecurity | Ethical Finance & EdTech
 ----------------------------------------
-
-My interest in integrating AI with financial technology has propelled my AI/ML journey, leading me to Data analysis/science.
+ 
+I'm an IT personnel interested building practical tools with AI, with a growing path in cybersecurity and a continuing interest in ethical finance and full stack development.
 
 * 🌍  I'm based in Abuja, Nigeria
 * ✉️  You can contact me at [abduloria@gmail.com](mailto:abduloria@gmail.com)
-* 🧠  I'm currently learning Writing in the Sciences at Stanford University and also in Arewa Data Science Academy's Data Science with Machine Learning
-* 🤝  I'm open to collaborating on Ethical Finance and Fin—Tech., Education, and Improvement projects with AI.
+* 🧠  I'm currently learning IBM cybersecurity analyst at Coursera and also a SOC analyst path (3MTT Cybersecurity Fellow; passed the ISC2 CC exam)
+* 🤝  I'm open to collaborating on Fin—Tech., Education,Cybersecurity and Improvement projects with AI.
 
 ### Skills
 
