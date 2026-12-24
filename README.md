@@ -4,7 +4,7 @@ Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-912
 Cybersecurity | Ethical Finance & EdTech
 ----------------------------------------
  
-I'm an IT personnel interested building practical tools with AI, with a growing path in cybersecurity and a continuing interest in ethical finance and full stack development.
+I'm an IT personnel interested in building practical tools with AI, with a growing path in cybersecurity and a continuing interest in Edtech, cybersecurity, ethical finance and full stack development.
 
 * 🌍  I'm based in Abuja, Nigeria
 * ✉️  You can contact me at [abduloria@gmail.com](mailto:abduloria@gmail.com)
