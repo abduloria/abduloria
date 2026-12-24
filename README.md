@@ -21,4 +21,14 @@ My interest in integrating AI with financial technology has propelled my AI/ML j
 
 ### Socials
 
-<p align="left"> <a href="https://www.github.com/abduloria" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /> </picture> </a></p>
+<p align="left"> 
+<a href="https://www.github.com/abduloria" target="_blank" rel="noreferrer"> 
+<picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> 
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" />
+ <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /> </picture> 
+
+<a href="https://www.isc2.org" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/isc2/468145" alt="ISC2" title="ISC2" width="32" height="32" /></a>
+
+<a href="https://laravel.com" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/laravel/FF2D20" alt="Laravel" title="Laravel" width="32" height="32" /></a>
+</p>
+</a></p>
